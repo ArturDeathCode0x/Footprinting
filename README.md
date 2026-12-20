@@ -3,6 +3,17 @@
 # `>_` FOOTPRINTING & OSINT LABS
 **Reconnaissance • Open-Source Intelligence • Attack Surface Mapping**
 
+
+<p align="center">
+  <img src="osint.jpeg" alt="" width="500">
+</p>
+
+
+
+
+
+
+
 <p>
   <a href="https://github.com/ArturDeathCode0x">
     <img src="https://img.shields.io/badge/AUTHOR-DeathCode-111111?style=for-the-badge&logo=github&logoColor=white" alt="Author">
